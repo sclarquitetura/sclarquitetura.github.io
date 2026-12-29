@@ -372,6 +372,10 @@ summary::-webkit-details-marker { display: none; }
   .contact-link .icon { margin-left: auto; }
   .footer p { font-size: .8rem; }
 }
+/* No tablet em pé o recorte central separava o sofá do seu reflexo. */
+@media (min-width: 701px) and (max-aspect-ratio: 5/4) {
+  .hero-image:nth-child(2) { object-position: 74% center; }
+}
 @media (max-width: 700px) {
   :root { --margin: 6vw; --space: 68px; }
   .hero-inner { min-height: 100vh; min-height: 100svh; padding-bottom: max(30px, env(safe-area-inset-bottom)); }
@@ -379,7 +383,7 @@ summary::-webkit-details-marker { display: none; }
   .hero-image:first-child { object-position: 76% center; }
   .hero-image:nth-child(2) { object-position: 85% center; }
   .hero-image:nth-child(3) { object-position: 69% center; }
-  .intro { align-self: end; padding-block: 70px clamp(44px, 14svh, 132px); }
+  .intro { align-self: end; padding-block: 70px clamp(44px, 9svh, 90px); }
   .intro h1 { font-size: clamp(4rem, 17.5vw, 6.8rem); margin-block: .31em .23em; }
   .intro-summary { font-size: clamp(1.05rem, 4.3vw, 1.28rem); max-width: 22em; }
   .profession { font-size: .685rem; gap: 12px; letter-spacing: .19em; }
