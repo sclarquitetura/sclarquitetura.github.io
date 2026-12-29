@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sclarquitetura.github.io/sitemap.xml
